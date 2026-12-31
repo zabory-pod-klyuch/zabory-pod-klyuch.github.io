@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Спасибо! Заявка отправлена — ЗаборДом</title>
+  <meta name="description" content="Спасибо за заявку! Мы свяжемся с вами в ближайшее время и договоримся о бесплатном замере.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#14120f">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120x120.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .thanks { min-height: 100vh; display: grid; place-items: center; text-align: center; padding: 120px 20px 80px; position: relative; overflow: hidden; }
+    .thanks::before { content: ""; position: absolute; top: -220px; left: 50%; transform: translateX(-50%); width: 760px; height: 760px; background: radial-gradient(circle, rgba(108,127,107,0.22), transparent 62%); pointer-events: none; }
+    .thanks-inner { position: relative; max-width: 640px; }
+    .thanks-ic {
+      width: 96px; height: 96px; margin: 0 auto 28px; border-radius: 50%;
+      display: grid; place-items: center; color: #ffffff;
+      background: linear-gradient(140deg, #55684f, #3f5140);
+      box-shadow: 0 24px 60px -18px rgba(108,127,107,0.22);
+      animation: pop 0.6s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+    }
+    .thanks-ic svg { width: 46px; height: 46px; }
+    @keyframes pop { from { transform: scale(0.4); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    .thanks h1 { font-family: var(--display); font-weight: 700; font-size: clamp(32px, 5vw, 50px); line-height: 1.12; margin: 14px 0 16px; }
+    .thanks p { color: var(--muted); font-size: 17px; line-height: 1.65; }
+    .thanks p + p { margin-top: 10px; }
+    .thanks-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 32px; }
+    .thanks-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 40px; text-align: left; }
+    .thanks-step { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
+    .thanks-step b { display: block; font-size: 14px; margin-bottom: 4px; }
+    .thanks-step span { font-size: 13px; color: var(--muted); line-height: 1.45; display: block; }
+    .thanks-step i { font-style: normal; font-family: var(--display); font-size: 13px; color: var(--accent-2); letter-spacing: 0.08em; }
+    @media (max-width: 620px) {
+      .thanks { padding-top: 100px; }
+      .thanks-steps { grid-template-columns: 1fr; }
+      .thanks-actions .btn { flex: 1 1 100%; }
+    }
+  </style>
+</head>
+<body>
+<header class="header scrolled" id="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo" aria-label="ЗаборДом — на главную">
+      <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 20V7.6l2.2-2.1 2.2 2.1V20"/><path d="M9.8 20V6.4L12 4.3l2.2 2.1V20"/><path d="M15.1 20V7.6l2.2-2.1 2.2 2.1V20"/><path d="M2.5 11.5h19"/><path d="M2.5 16h19"/></svg></span>
+      <span><span class="logo-name">ЗаборДом</span><small>заборы и ворота под ключ</small></span>
+    </a>
+    <div class="header-cta">
+      <a href="index.html" class="btn btn-ghost btn-sm">На главную</a>
+    </div>
+  </div>
+</header>
+
+<main class="thanks">
+  <div class="thanks-inner">
+    <div class="thanks-ic" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+    </div>
+    <span class="eyebrow" style="justify-content:center;">Заявка получена</span>
+    <h1>Спасибо! <span class="grad">Заявка отправлена</span></h1>
+    <p>Мы уже видим вашу заявку и свяжемся с вами в ближайшее время — обычно в течение 15 минут в рабочее время.</p>
+    <p>Менеджер уточнит детали, ответит на вопросы и договорится об удобном времени бесплатного замера.</p>
+
+    <div class="thanks-actions">
+      <a href="index.html#pricing" class="btn btn-primary">Посмотреть цены</a>
+      <a href="index.html" class="btn btn-ghost">Вернуться на главную</a>
+    </div>
+
+    <div class="thanks-steps">
+      <div class="thanks-step"><i>ШАГ 1</i><b>Позвоним в течение 15 минут</b><span>Уточним длину участка, тип забора и высоту, назовём срок.</span></div>
+      <div class="thanks-step"><i>ШАГ 2</i><b>Замер и смета</b><span>Замерщик приедет на участок, проверит грунт и посчитает смету.</span></div>
+      <div class="thanks-step"><i>ШАГ 3</i><b>Договор и изготовление</b><span>Фиксируем цену и сроки, варим каркас и ставим забор. Гарантия 5 лет.</span></div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+      <span>© 2027 Компания «ЗаборДом», Орёл.</span>
+      <span><a href="privacy.html">Политика конфиденциальности</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
